@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>나의 프로필</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Source+Serif+4:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="hero">
+      <div class="background-letter">a</div>
+
+      <header class="topbar">
+        <div class="brand">
+          <span class="dot"></span>
+          <span class="brand-name">Profile Studio</span>
+        </div>
+        <nav class="nav">
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <section class="profile-card">
+        <div class="profile-meta">
+          <span class="eyebrow">Show case</span>
+          <h1 class="profile-title">Mock-up Portfolio</h1>
+          <p class="profile-description">
+            프론트엔드 개발자 김현우입니다. 감각적인 UI와 부드러운 인터랙션을 중심으로
+            사람들에게 만족스러운 경험을 제공합니다.
+          </p>
+          <div class="profile-links">
+            <a class="primary" href="#contact">프로젝트 문의</a>
+            <a class="ghost" href="#projects">프로젝트 보기</a>
+          </div>
+        </div>
+        <div class="profile-visual">
+          <img
+            src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=640&q=80"
+            alt="프로필 사진"
+          />
+        </div>
+      </section>
+
+      <aside class="message-bubble" id="intro-bubble">
+        <div class="bubble-content">
+          <p class="bubble-eyebrow">새로운 업데이트</p>
+          <h2 class="bubble-title">포트폴리오에 인터랙션을 더했습니다</h2>
+          <p class="bubble-body">
+            이제 프로젝트별로 빠르게 디자인을 시연하고, 배경 제거와 색상 보정 같은
+            기능을 추가했습니다. Adobe Express 워크플로에서 영감을 받았습니다.
+          </p>
+        </div>
+        <button class="bubble-close" aria-label="팝업 닫기">
+          <span>Close</span>
+        </button>
+      </aside>
+
+      <section class="quick-stats">
+        <div>
+          <span class="stat-number">8+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div>
+          <span class="stat-number">24</span>
+          <span class="stat-label">Completed Projects</span>
+        </div>
+        <div>
+          <span class="stat-number">5</span>
+          <span class="stat-label">Design Awards</span>
+        </div>
+      </section>
+    </main>
+
+    <section id="about" class="info-section">
+      <div class="info-container">
+        <h2>About Me</h2>
+        <p>
+          사용자 경험을 중심으로 한 웹 인터페이스를 설계하고 구축합니다. 반응형 레이아웃,
+          접근성을 고려한 컴포넌트, 디테일한 마이크로 인터랙션이 제 전문 분야입니다.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="info-section alt">
+      <div class="info-container">
+        <h2>Highlighted Projects</h2>
+        <ul class="project-list">
+          <li>
+            <span class="project-name">Creative Board</span>
+            <span class="project-meta">Design System · 2024</span>
+          </li>
+          <li>
+            <span class="project-name">Atlas Labs</span>
+            <span class="project-meta">Landing Experience · 2023</span>
+          </li>
+          <li>
+            <span class="project-name">Muse Mobile</span>
+            <span class="project-meta">UI/UX Overhaul · 2022</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="info-section">
+      <div class="info-container contact">
+        <h2>Contact</h2>
+        <div class="contact-links">
+          <a href="mailto:hello@hyunwoo.dev">hello@hyunwoo.dev</a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">
+            LinkedIn
+          </a>
+          <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
